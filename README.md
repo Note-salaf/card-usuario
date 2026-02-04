@@ -1,4 +1,5 @@
 # Card de Perfil – HTML e CSS
+Demo: https://note-salaf.github.io/card-usuario/
 
 Projeto simples desenvolvido com **HTML e CSS**, com foco em praticar estruturação de layout, estilização moderna e efeitos visuais usados no dia a dia do front-end.
 
@@ -56,3 +57,4 @@ Todo o código foi digitado, analisado e compreendido como parte do processo de 
 ---
 
 Desenvolvido para fins de estudo 📖
+
